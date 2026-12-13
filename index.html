@@ -3,28 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bahasa Inggris Wajib — Units 5, 6 & 7 Study Guide</title>
+  <title>Bahasa Inggris Tingkat Lanjut — Units 5, 6 &amp; 7 Study Guide</title>
   <style>
     :root {
-      --bg: #f4f7fb;
+      --bg: #f3f6fb;
       --surface: #ffffff;
       --surface-alt: #eef3f9;
-      --text: #162032;
-      --muted: #52627a;
+      --text: #131d2e;
+      --muted: #516178;
       --primary: #1d4ed8;
       --primary-dark: #1e3a8a;
-      --accent: #0d9488;
+      --accent: #0f766e;
       --accent-soft: #ccfbf1;
-      --warning-soft: #fef3c7;
-      --warning-text: #92400e;
+      --amber: #b45309;
+      --amber-soft: #fef3c7;
       --success: #15803d;
       --success-soft: #dcfce7;
       --danger: #b91c1c;
       --danger-soft: #fee2e2;
-      --border: #dce4ef;
-      --shadow: 0 10px 30px rgba(22, 32, 50, 0.07);
+      --border: #dbe3ef;
+      --shadow: 0 10px 28px rgba(19, 29, 46, 0.07);
       --radius: 16px;
-      --transition: 0.22s ease;
+      --transition: 0.2s ease;
     }
 
     * {
@@ -45,20 +45,20 @@
     header {
       position: sticky;
       top: 0;
-      z-index: 100;
-      background: rgba(255, 255, 255, 0.92);
+      z-index: 120;
+      background: rgba(255, 255, 255, 0.94);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
     }
 
     .nav-container {
-      max-width: 1140px;
+      max-width: 1180px;
       margin: 0 auto;
-      padding: 0.85rem 1.25rem;
+      padding: 0.8rem 1.25rem;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 1rem;
+      gap: 0.85rem;
       flex-wrap: wrap;
     }
 
@@ -66,18 +66,20 @@
       display: flex;
       align-items: center;
       gap: 0.65rem;
-      font-weight: 700;
-      font-size: 1.05rem;
+      font-weight: 800;
+      font-size: 1rem;
       color: var(--primary-dark);
+      background: none;
+      border: none;
       cursor: pointer;
     }
 
     .brand-badge {
       background: linear-gradient(135deg, var(--primary), var(--accent));
       color: #fff;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 800;
-      padding: 0.35rem 0.6rem;
+      padding: 0.35rem 0.65rem;
       border-radius: 10px;
       letter-spacing: 0.03em;
     }
@@ -85,7 +87,7 @@
     nav {
       display: flex;
       align-items: center;
-      gap: 0.4rem;
+      gap: 0.35rem;
       flex-wrap: wrap;
     }
 
@@ -94,8 +96,8 @@
       background: transparent;
       color: var(--muted);
       font-weight: 600;
-      font-size: 0.92rem;
-      padding: 0.5rem 0.9rem;
+      font-size: 0.9rem;
+      padding: 0.48rem 0.88rem;
       border-radius: 999px;
       cursor: pointer;
       transition: var(--transition);
@@ -109,16 +111,16 @@
     .nav-btn.active {
       background: var(--primary);
       color: #fff;
-      box-shadow: 0 4px 12px rgba(29, 78, 216, 0.25);
+      box-shadow: 0 4px 12px rgba(29, 78, 216, 0.24);
     }
 
     .notes-toggle-btn {
       border: 1px solid var(--border);
       background: var(--surface-alt);
       color: var(--text);
-      font-weight: 600;
-      font-size: 0.88rem;
-      padding: 0.48rem 0.85rem;
+      font-weight: 700;
+      font-size: 0.86rem;
+      padding: 0.48rem 0.88rem;
       border-radius: 999px;
       cursor: pointer;
       transition: var(--transition);
@@ -129,20 +131,19 @@
       color: var(--primary);
     }
 
-    /* Main Container */
     main {
-      max-width: 1140px;
+      max-width: 1180px;
       margin: 0 auto;
       padding: 2rem 1.25rem 4rem;
     }
 
     .view-section {
       display: none;
-      animation: fadeIn 0.28s ease;
     }
 
     .view-section.active {
       display: block;
+      animation: fadeIn 0.25s ease;
     }
 
     @keyframes fadeIn {
@@ -150,72 +151,68 @@
       to { opacity: 1; transform: translateY(0); }
     }
 
-    /* Hero Section */
+    /* Hero */
     .hero {
-      background: linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 55%, #0f766e 100%);
+      background: linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 52%, #0f766e 100%);
       color: #fff;
       border-radius: 24px;
-      padding: 2.5rem 2rem;
+      padding: 2.4rem 2rem;
       box-shadow: var(--shadow);
-      position: relative;
-      overflow: hidden;
     }
 
     .hero-tag {
       display: inline-block;
       background: rgba(255, 255, 255, 0.16);
-      border: 1px solid rgba(255, 255, 255, 0.28);
+      border: 1px solid rgba(255, 255, 255, 0.3);
       padding: 0.3rem 0.8rem;
       border-radius: 999px;
       font-size: 0.82rem;
-      font-weight: 600;
-      margin-bottom: 1rem;
+      font-weight: 700;
+      margin-bottom: 0.9rem;
     }
 
     .hero h1 {
-      font-size: clamp(1.75rem, 3.6vw, 2.65rem);
+      font-size: clamp(1.7rem, 3.5vw, 2.55rem);
       line-height: 1.2;
-      margin-bottom: 0.85rem;
-      max-width: 780px;
+      margin-bottom: 0.8rem;
+      max-width: 820px;
     }
 
     .hero p {
-      color: rgba(255, 255, 255, 0.9);
-      max-width: 720px;
-      font-size: 1.02rem;
-      margin-bottom: 1.5rem;
+      color: rgba(255, 255, 255, 0.92);
+      max-width: 760px;
+      font-size: 1rem;
     }
 
     .meta-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 0.9rem;
+      gap: 0.85rem;
       margin-top: 1.5rem;
     }
 
     .meta-card {
-      background: rgba(255, 255, 255, 0.12);
-      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: rgba(255, 255, 255, 0.13);
+      border: 1px solid rgba(255, 255, 255, 0.24);
       border-radius: 14px;
       padding: 0.9rem 1rem;
     }
 
     .meta-label {
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       text-transform: uppercase;
       letter-spacing: 0.06em;
-      opacity: 0.8;
+      opacity: 0.82;
       margin-bottom: 0.2rem;
     }
 
     .meta-value {
-      font-weight: 600;
+      font-weight: 700;
       font-size: 0.96rem;
     }
 
-    /* Quick Cards */
     .section-heading {
-      margin: 2.2rem 0 1rem;
+      margin: 2.1rem 0 1rem;
       display: flex;
       align-items: baseline;
       justify-content: space-between;
@@ -224,26 +221,25 @@
     }
 
     .section-heading h2 {
-      font-size: 1.45rem;
-      color: var(--text);
+      font-size: 1.4rem;
     }
 
     .section-heading span {
       color: var(--muted);
-      font-size: 0.92rem;
+      font-size: 0.9rem;
     }
 
-    .unit-cards-grid {
+    .grid-3 {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 1.25rem;
+      gap: 1.2rem;
     }
 
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 1.5rem;
+      padding: 1.45rem;
       box-shadow: var(--shadow);
     }
 
@@ -262,33 +258,37 @@
 
     .pill {
       display: inline-block;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 700;
-      padding: 0.25rem 0.65rem;
+      padding: 0.24rem 0.65rem;
       border-radius: 999px;
       background: var(--surface-alt);
       color: var(--primary-dark);
-      margin-bottom: 0.5rem;
+      margin-bottom: 0.45rem;
     }
 
     .pill.teal {
       background: var(--accent-soft);
-      color: #0f766e;
+      color: var(--accent);
+    }
+
+    .pill.amber {
+      background: var(--amber-soft);
+      color: var(--amber);
     }
 
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 0.4rem;
+      gap: 0.35rem;
       border: none;
       border-radius: 10px;
-      padding: 0.65rem 1.15rem;
-      font-weight: 600;
-      font-size: 0.92rem;
+      padding: 0.62rem 1.1rem;
+      font-weight: 700;
+      font-size: 0.9rem;
       cursor: pointer;
       transition: var(--transition);
-      text-decoration: none;
     }
 
     .btn-primary {
@@ -312,11 +312,11 @@
     }
 
     .btn-sm {
-      padding: 0.42rem 0.8rem;
+      padding: 0.44rem 0.82rem;
       font-size: 0.84rem;
     }
 
-    /* Unit Banner */
+    /* Unit Banner & Sub-navigation */
     .unit-banner {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -324,7 +324,7 @@
       border-radius: var(--radius);
       padding: 1.5rem 1.75rem;
       box-shadow: var(--shadow);
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.25rem;
     }
 
     .unit-banner.u6 {
@@ -336,69 +336,76 @@
     }
 
     .unit-banner h1 {
-      font-size: 1.7rem;
-      margin-bottom: 0.4rem;
+      font-size: 1.65rem;
+      margin-bottom: 0.35rem;
     }
 
-    .focus-badges {
+    .sub-tabs {
       display: flex;
       gap: 0.5rem;
       flex-wrap: wrap;
-      margin-top: 0.9rem;
+      margin-bottom: 1.25rem;
     }
 
-    /* Grammar Blocks */
-    .grammar-controls {
-      display: flex;
-      gap: 0.5rem;
-      flex-wrap: wrap;
-      margin-bottom: 1rem;
-    }
-
-    .tab-mini {
-      padding: 0.45rem 0.9rem;
-      border-radius: 8px;
+    .tab-btn {
+      padding: 0.52rem 0.95rem;
+      border-radius: 10px;
       border: 1px solid var(--border);
-      background: var(--surface-alt);
-      font-weight: 600;
+      background: var(--surface);
+      color: var(--muted);
+      font-weight: 700;
       font-size: 0.88rem;
       cursor: pointer;
-      color: var(--muted);
+      transition: var(--transition);
     }
 
-    .tab-mini.active {
+    .tab-btn:hover {
+      border-color: var(--primary);
+      color: var(--text);
+    }
+
+    .tab-btn.active {
       background: var(--primary);
       color: #fff;
       border-color: var(--primary);
     }
 
-    .formula-box {
+    .formula-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 0.85rem;
       margin: 1rem 0;
     }
 
-    .formula-item {
+    .formula-card {
       background: var(--surface-alt);
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 0.9rem 1rem;
     }
 
-    .formula-type {
-      font-size: 0.76rem;
+    .formula-label {
+      font-size: 0.74rem;
       font-weight: 800;
       text-transform: uppercase;
       color: var(--primary-dark);
       margin-bottom: 0.25rem;
     }
 
-    .formula-code {
+    .formula-text {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
+      font-weight: 700;
       color: var(--text);
-      font-weight: 600;
+    }
+
+    .markers-box {
+      background: var(--amber-soft);
+      color: var(--amber);
+      border-radius: 12px;
+      padding: 0.9rem 1.1rem;
+      margin-top: 0.85rem;
+      font-size: 0.92rem;
     }
 
     .example-list {
@@ -411,33 +418,24 @@
     .example-list li {
       background: #f8fafc;
       border-left: 3px solid var(--accent);
-      padding: 0.6rem 0.85rem;
+      padding: 0.65rem 0.9rem;
       border-radius: 0 8px 8px 0;
       font-size: 0.94rem;
     }
 
-    .markers-box {
-      background: var(--warning-soft);
-      color: var(--warning-text);
-      border-radius: 12px;
-      padding: 0.9rem 1.1rem;
-      margin-top: 0.85rem;
-      font-size: 0.92rem;
-    }
-
-    /* Vocabulary Cards */
+    /* Vocabulary & Flashcard Modes */
     .vocab-toolbar {
       display: flex;
       gap: 0.75rem;
       flex-wrap: wrap;
-      margin-bottom: 1.1rem;
       align-items: center;
       justify-content: space-between;
+      margin-bottom: 1.1rem;
     }
 
     .search-input {
-      flex: 1 1 240px;
-      padding: 0.6rem 0.9rem;
+      flex: 1 1 230px;
+      padding: 0.58rem 0.9rem;
       border: 1px solid var(--border);
       border-radius: 10px;
       font-size: 0.92rem;
@@ -452,26 +450,25 @@
     }
 
     .vocab-card {
-      background: var(--surface);
+      background: #fbfdff;
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 1rem 1.1rem;
       cursor: pointer;
       transition: var(--transition);
-      position: relative;
     }
 
     .vocab-card:hover {
       border-color: var(--primary);
-      box-shadow: 0 6px 18px rgba(29, 78, 216, 0.08);
+      transform: translateY(-2px);
     }
 
     .vocab-card.mastered {
       border-color: var(--accent);
-      background: #f6fffe;
+      background: #f2fdfa;
     }
 
-    .vocab-word-row {
+    .vocab-top {
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -479,43 +476,105 @@
     }
 
     .vocab-word {
-      font-weight: 700;
-      font-size: 1.05rem;
+      font-weight: 800;
+      font-size: 1.03rem;
       color: var(--primary-dark);
     }
 
     .vocab-pos {
-      font-size: 0.76rem;
+      font-size: 0.74rem;
       font-weight: 700;
-      color: var(--muted);
       background: var(--surface-alt);
-      padding: 0.15rem 0.5rem;
+      color: var(--muted);
+      padding: 0.14rem 0.5rem;
       border-radius: 999px;
     }
 
     .vocab-meaning {
       margin-top: 0.45rem;
       font-weight: 600;
-      color: var(--text);
-      font-size: 0.93rem;
+      font-size: 0.92rem;
     }
 
-    .vocab-context {
-      margin-top: 0.45rem;
-      font-size: 0.86rem;
+    .vocab-example {
+      margin-top: 0.4rem;
+      font-size: 0.85rem;
       color: var(--muted);
       font-style: italic;
     }
 
-    .vocab-hint {
+    .vocab-status {
       margin-top: 0.55rem;
       font-size: 0.75rem;
+      font-weight: 700;
       color: var(--accent);
-      font-weight: 600;
     }
 
-    /* Quiz Styles */
-    .quiz-header-bar {
+    .flash-stage {
+      background: linear-gradient(145deg, #f8faff, #eef4ff);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 1.8rem 1.4rem;
+      text-align: center;
+      max-width: 640px;
+      margin: 0.5rem auto 1rem;
+    }
+
+    .flash-word {
+      font-size: 1.65rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin: 0.4rem 0;
+    }
+
+    .flash-back {
+      margin-top: 0.8rem;
+      padding-top: 0.8rem;
+      border-top: 1px dashed var(--border);
+    }
+
+    /* Interactive Sentence Lab */
+    .lab-box {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.1rem;
+      margin-top: 0.75rem;
+    }
+
+    .choice-chip {
+      display: inline-block;
+      margin: 0.3rem 0.35rem 0 0;
+      padding: 0.48rem 0.82rem;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .choice-chip:hover {
+      border-color: var(--primary);
+      background: #eff6ff;
+    }
+
+    .choice-chip.selected-ok {
+      background: var(--success-soft);
+      border-color: var(--success);
+      color: var(--success);
+    }
+
+    .choice-chip.selected-bad {
+      background: var(--danger-soft);
+      border-color: var(--danger);
+      color: var(--danger);
+    }
+
+    /* Quiz */
+    .quiz-top {
       display: flex;
       flex-wrap: wrap;
       gap: 0.75rem;
@@ -523,52 +582,51 @@
       justify-content: space-between;
       background: var(--surface);
       border: 1px solid var(--border);
-      padding: 1rem 1.25rem;
+      padding: 1.1rem 1.3rem;
       border-radius: var(--radius);
-      margin-bottom: 1.25rem;
+      margin-bottom: 1.1rem;
       box-shadow: var(--shadow);
     }
 
-    .score-pill {
+    .score-badge {
       background: var(--surface-alt);
       border: 1px solid var(--border);
-      padding: 0.45rem 0.9rem;
+      padding: 0.48rem 0.95rem;
       border-radius: 999px;
-      font-weight: 700;
-      font-size: 0.92rem;
+      font-weight: 800;
+      font-size: 0.9rem;
     }
 
     .question-card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 1.35rem;
+      padding: 1.3rem;
       margin-bottom: 1rem;
-      box-shadow: 0 4px 14px rgba(22, 32, 50, 0.04);
+      box-shadow: 0 4px 14px rgba(19, 29, 46, 0.04);
     }
 
     .q-meta {
       display: flex;
       justify-content: space-between;
-      align-items: center;
-      margin-bottom: 0.5rem;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
+      font-weight: 700;
       color: var(--muted);
-      font-weight: 600;
+      margin-bottom: 0.45rem;
     }
 
     .q-prompt {
       font-weight: 700;
-      font-size: 1.02rem;
-      margin-bottom: 0.85rem;
+      font-size: 1rem;
+      margin-bottom: 0.8rem;
     }
 
-    .options-list {
+    .options-grid {
       display: grid;
       gap: 0.5rem;
     }
 
-    .option-btn {
+    .opt-btn {
       text-align: left;
       width: 100%;
       padding: 0.65rem 0.9rem;
@@ -576,31 +634,30 @@
       border: 1px solid var(--border);
       background: #f9fbfe;
       color: var(--text);
-      font-size: 0.93rem;
+      font-size: 0.92rem;
       cursor: pointer;
       transition: var(--transition);
     }
 
-    .option-btn:hover:not(:disabled) {
+    .opt-btn:hover:not(:disabled) {
       border-color: var(--primary);
-      background: #eef4ff;
+      background: #edf4ff;
     }
 
-    .option-btn.correct {
+    .opt-btn.correct {
       background: var(--success-soft);
       border-color: var(--success);
       color: var(--success);
       font-weight: 700;
     }
 
-    .option-btn.wrong {
+    .opt-btn.wrong {
       background: var(--danger-soft);
       border-color: var(--danger);
       color: var(--danger);
-      font-weight: 600;
     }
 
-    .fill-row {
+    .fill-wrap {
       display: flex;
       gap: 0.6rem;
       flex-wrap: wrap;
@@ -608,35 +665,35 @@
 
     .fill-input {
       flex: 1 1 220px;
-      padding: 0.6rem 0.85rem;
+      padding: 0.58rem 0.85rem;
       border-radius: 10px;
       border: 1px solid var(--border);
-      font-size: 0.93rem;
+      font-size: 0.92rem;
     }
 
-    .feedback-box {
-      margin-top: 0.75rem;
-      padding: 0.7rem 0.9rem;
+    .feedback {
+      margin-top: 0.7rem;
+      padding: 0.68rem 0.9rem;
       border-radius: 10px;
-      font-size: 0.89rem;
+      font-size: 0.88rem;
       display: none;
     }
 
-    .feedback-box.show {
+    .feedback.show {
       display: block;
     }
 
-    .feedback-box.ok {
+    .feedback.ok {
       background: var(--success-soft);
       color: var(--success);
     }
 
-    .feedback-box.err {
+    .feedback.err {
       background: var(--danger-soft);
       color: var(--danger);
     }
 
-    /* Notes Drawer Modal */
+    /* Modal Notes */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -645,14 +702,14 @@
       align-items: center;
       justify-content: center;
       padding: 1rem;
-      z-index: 200;
+      z-index: 250;
     }
 
     .modal-backdrop.open {
       display: flex;
     }
 
-    .modal-panel {
+    .modal-card {
       background: var(--surface);
       border-radius: 18px;
       max-width: 560px;
@@ -661,15 +718,15 @@
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
     }
 
-    .modal-panel textarea {
+    .modal-card textarea {
       width: 100%;
-      min-height: 170px;
-      margin: 0.85rem 0;
+      min-height: 165px;
+      margin: 0.8rem 0;
       padding: 0.8rem;
       border-radius: 12px;
       border: 1px solid var(--border);
       font-family: inherit;
-      font-size: 0.94rem;
+      font-size: 0.93rem;
     }
 
     footer {
@@ -678,295 +735,777 @@
       color: var(--muted);
       font-size: 0.88rem;
     }
-
-    @media (max-width: 640px) {
-      .hero {
-        padding: 1.75rem 1.25rem;
-      }
-      .nav-container {
-        padding: 0.7rem 1rem;
-      }
-    }
   </style>
 </head>
 <body>
 
   <header>
     <div class="nav-container">
-      <div class="brand" onclick="switchView('home')">
-        <span class="brand-badge">BIW · U5–U7</span>
-        <span>Bahasa Inggris Wajib</span>
-      </div>
+      <button type="button" class="brand" onclick="switchView('home')">
+        <span class="brand-badge">BING TL · U5–U7</span>
+        <span>Bahasa Inggris Tingkat Lanjut</span>
+      </button>
 
-      <nav aria-label="Primary Navigation">
-        <button class="nav-btn active" data-view="home" onclick="switchView('home')">Home</button>
-        <button class="nav-btn" data-view="unit5" onclick="switchView('unit5')">Unit 5</button>
-        <button class="nav-btn" data-view="unit6" onclick="switchView('unit6')">Unit 6</button>
-        <button class="nav-btn" data-view="unit7" onclick="switchView('unit7')">Unit 7</button>
-        <button class="nav-btn" data-view="quiz" onclick="switchView('quiz')">Interactive Quiz (15)</button>
+      <nav aria-label="Main Menu">
+        <button type="button" class="nav-btn active" data-view="home" onclick="switchView('home')">Home</button>
+        <button type="button" class="nav-btn" data-view="unit5" onclick="switchView('unit5')">Unit 5</button>
+        <button type="button" class="nav-btn" data-view="unit6" onclick="switchView('unit6')">Unit 6</button>
+        <button type="button" class="nav-btn" data-view="unit7" onclick="switchView('unit7')">Unit 7</button>
+        <button type="button" class="nav-btn" data-view="quiz" onclick="switchView('quiz')">Quiz (15)</button>
       </nav>
 
-      <button class="notes-toggle-btn" onclick="openNotesModal()">Study Notes</button>
+      <button type="button" class="notes-toggle-btn" onclick="openNotes()">Study Notes</button>
     </div>
   </header>
 
   <main>
-    <!-- HOME SECTION -->
+    <!-- HOME VIEW -->
     <section id="view-home" class="view-section active">
       <div class="hero">
-        <span class="hero-tag">Digital Study Guide · Units 5, 6 &amp; 7</span>
-        <h1>Bahasa Inggris Wajib: Interactive Textbook Summary &amp; Practice Hub</h1>
+        <span class="hero-tag">Interactive Study Guide · Units 5, 6 &amp; 7</span>
+        <h1>Bahasa Inggris Tingkat Lanjut: Units 5–7 Learning Hub</h1>
         <p>
-          An interactive revision guide covering themes, grammar formulas, time markers, curated vocabulary,
-          and 15 practice questions across Unit 5, Unit 6, and Unit 7.
+          Panduan belajar interaktif berbasis buku materi Unit 5, Unit 6, dan Unit 7 — dilengkapi rumus tata bahasa,
+          penanda waktu/aturan pakai, bank kosakata + mode kartu balik, lab kalimat interaktif, dan 15 soal kuis.
         </p>
 
         <div class="meta-grid">
           <div class="meta-card">
-            <div class="meta-label">Subject</div>
-            <div class="meta-value">Bahasa Inggris Wajib</div>
+            <div class="meta-label">Nama Siswa</div>
+            <div class="meta-value">Syathir Athallah Alvis</div>
           </div>
           <div class="meta-card">
-            <div class="meta-label">Class</div>
-            <div class="meta-value">[Fill Your Class, e.g., XII MIPA / XII IPS]</div>
+            <div class="meta-label">Kelas</div>
+            <div class="meta-value">XII 1 PA</div>
           </div>
           <div class="meta-card">
-            <div class="meta-label">Student / Group Members</div>
-            <div class="meta-value">[Fill Member Name(s) &amp; Student ID]</div>
+            <div class="meta-label">Mata Pelajaran</div>
+            <div class="meta-value">Bahasa Inggris Tingkat Lanjut</div>
           </div>
           <div class="meta-card">
-            <div class="meta-label">Textbook Source</div>
-            <div class="meta-value">[Fill Textbook Title &amp; Edition]</div>
+            <div class="meta-label">Sumber Materi</div>
+            <div class="meta-value">Buku Materi Unit 5, 6 &amp; 7 (86539.pdf)</div>
           </div>
         </div>
       </div>
 
       <div class="section-heading">
-        <h2>Explore Study Units</h2>
-        <span>Click a unit card or use the top navigation bar</span>
+        <h2>Pilih Unit Pembelajaran</h2>
+        <span>Klik kartu unit untuk masuk ke materi lengkap &amp; latihan</span>
       </div>
 
-      <div class="unit-cards-grid">
+      <div class="grid-3">
         <div class="card unit-preview-card">
           <div>
             <span class="pill">Unit 5</span>
-            <h3 id="home-u5-title">[Unit 5 Title — Verify from Textbook]</h3>
-            <p id="home-u5-summary" style="color: var(--muted); font-size: 0.93rem; margin-top: 0.45rem;">
-              Theme overview, primary grammar patterns, time expressions, and 12 core vocabulary items.
+            <h3>Crime, Justice, Employment &amp; Clauses/Modals</h3>
+            <p style="color:var(--muted); font-size:0.92rem; margin-top:0.4rem;">
+              Relative clauses (defining &amp; non-defining), obligation/necessity/permission, legal terms, dan employment.
             </p>
           </div>
           <div>
-            <button class="btn btn-primary btn-sm" onclick="switchView('unit5')">Open Unit 5</button>
+            <button type="button" class="btn btn-primary btn-sm" onclick="switchView('unit5')">Buka Unit 5</button>
           </div>
         </div>
 
         <div class="card unit-preview-card">
           <div>
             <span class="pill teal">Unit 6</span>
-            <h3 id="home-u6-title">[Unit 6 Title — Verify from Textbook]</h3>
-            <p id="home-u6-summary" style="color: var(--muted); font-size: 0.93rem; margin-top: 0.45rem;">
-              Communicative focus, core tense/clause structures, usage rules, and 12 key vocabulary items.
+            <h3>Images, Emotions, Verbs &amp; Participle Clauses</h3>
+            <p style="color:var(--muted); font-size:0.92rem; margin-top:0.4rem;">
+              Simple vs. continuous verbs, participle clauses (adverbial &amp; after nouns), adjectives for images, dan emotions.
             </p>
           </div>
           <div>
-            <button class="btn btn-primary btn-sm" onclick="switchView('unit6')">Open Unit 6</button>
+            <button type="button" class="btn btn-primary btn-sm" onclick="switchView('unit6')">Buka Unit 6</button>
           </div>
         </div>
 
         <div class="card unit-preview-card">
           <div>
-            <span class="pill" style="background:#fef3c7; color:#92400e;">Unit 7</span>
-            <h3 id="home-u7-title">[Unit 7 Title — Verify from Textbook]</h3>
-            <p id="home-u7-summary" style="color: var(--muted); font-size: 0.93rem; margin-top: 0.45rem;">
-              Key reading/speaking focus, sentence formulas, contextual examples, and 12 vocabulary items.
+            <span class="pill amber">Unit 7</span>
+            <h3>Speculation, Cleft Sentences &amp; Word Formation</h3>
+            <p style="color:var(--muted); font-size:0.92rem; margin-top:0.4rem;">
+              Deduction &amp; speculation modals/expressions, cleft sentences (It / Wh- / All), compound adjectives, dan noun suffixes.
             </p>
           </div>
           <div>
-            <button class="btn btn-primary btn-sm" onclick="switchView('unit7')">Open Unit 7</button>
+            <button type="button" class="btn btn-primary btn-sm" onclick="switchView('unit7')">Buka Unit 7</button>
           </div>
         </div>
       </div>
 
       <div class="section-heading">
-        <h2>Study Progress Overview</h2>
-        <span>Saved locally in your browser</span>
+        <h2>Ringkasan Progres Belajar</h2>
+        <span>Tersimpan otomatis di peramban</span>
       </div>
-      <div class="card" style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:center; justify-content:space-between;">
-        <div>
-          <strong>Vocabulary Mastered:</strong> <span id="home-vocab-progress">0 / 36</span>
-        </div>
-        <div>
-          <strong>Best Quiz Score:</strong> <span id="home-quiz-best">Not attempted yet</span>
-        </div>
-        <button class="btn btn-secondary btn-sm" onclick="switchView('quiz')">Start 15-Question Quiz</button>
+
+      <div class="card" style="display:flex; flex-wrap:wrap; gap:1.25rem; align-items:center; justify-content:space-between;">
+        <div><strong>Kosakata Ditandai Selesai:</strong> <span id="home-vocab-stat">0 / 36</span></div>
+        <div><strong>Skor Terbaik Kuis (15 Soal):</strong> <span id="home-quiz-stat">Belum dikerjakan</span></div>
+        <button type="button" class="btn btn-secondary btn-sm" onclick="switchView('quiz')">Mulai Kuis 15 Soal</button>
       </div>
     </section>
 
-    <!-- UNIT 5, 6, 7 CONTAINERS POPULATED DYNAMICALLY -->
+    <!-- UNIT CONTAINERS -->
     <section id="view-unit5" class="view-section"></section>
     <section id="view-unit6" class="view-section"></section>
     <section id="view-unit7" class="view-section"></section>
 
-    <!-- INTERACTIVE QUIZ SECTION -->
+    <!-- QUIZ VIEW -->
     <section id="view-quiz" class="view-section">
-      <div class="quiz-header-bar">
+      <div class="quiz-top">
         <div>
-          <h1 style="font-size: 1.5rem;">Interactive Practice Quiz</h1>
-          <p style="color: var(--muted); font-size: 0.9rem;">
-            15 questions total (5 from Unit 5, 5 from Unit 6, and 5 from Unit 7). Check answers immediately.
+          <h1 style="font-size:1.5rem;">Interactive Practice Quiz</h1>
+          <p style="color:var(--muted); font-size:0.9rem;">
+            15 soal (5 soal Unit 5, 5 soal Unit 6, dan 5 soal Unit 7). Jawaban langsung diperiksa beserta penjelasannya.
           </p>
         </div>
-
         <div style="display:flex; gap:0.6rem; align-items:center; flex-wrap:wrap;">
-          <div class="score-pill" id="live-score-display">Score: 0 / 15</div>
-          <button class="btn btn-secondary btn-sm" onclick="resetQuiz()">Reset Quiz</button>
+          <div class="score-badge" id="quiz-score-badge">Skor: 0 / 15</div>
+          <button type="button" class="btn btn-secondary btn-sm" onclick="resetQuiz()">Ulangi Kuis</button>
         </div>
       </div>
 
-      <div class="grammar-controls" style="margin-bottom: 1.15rem;">
-        <button class="tab-mini active" data-qfilter="all" onclick="filterQuiz('all', this)">All Questions (15)</button>
-        <button class="tab-mini" data-qfilter="Unit 5" onclick="filterQuiz('Unit 5', this)">Unit 5 (5)</button>
-        <button class="tab-mini" data-qfilter="Unit 6" onclick="filterQuiz('Unit 6', this)">Unit 6 (5)</button>
-        <button class="tab-mini" data-qfilter="Unit 7" onclick="filterQuiz('Unit 7', this)">Unit 7 (5)</button>
+      <div class="sub-tabs">
+        <button type="button" class="tab-btn active" data-qfilter="all" onclick="setQuizFilter('all', this)">Semua Soal (15)</button>
+        <button type="button" class="tab-btn" data-qfilter="Unit 5" onclick="setQuizFilter('Unit 5', this)">Unit 5 (5)</button>
+        <button type="button" class="tab-btn" data-qfilter="Unit 6" onclick="setQuizFilter('Unit 6', this)">Unit 6 (5)</button>
+        <button type="button" class="tab-btn" data-qfilter="Unit 7" onclick="setQuizFilter('Unit 7', this)">Unit 7 (5)</button>
       </div>
 
-      <div id="quiz-container"></div>
+      <div id="quiz-list"></div>
     </section>
   </main>
 
-  <!-- PERSONAL STUDY NOTES MODAL -->
-  <div id="notes-modal" class="modal-backdrop" onclick="closeNotesOnBackdrop(event)">
-    <div class="modal-panel">
+  <!-- NOTES MODAL -->
+  <div id="notes-modal" class="modal-backdrop" onclick="handleBackdropClick(event)">
+    <div class="modal-card">
       <div style="display:flex; justify-content:space-between; align-items:center;">
-        <h3>Quick Textbook Study Notes</h3>
-        <button class="btn btn-secondary btn-sm" onclick="closeNotesModal()">Close</button>
+        <h3>Catatan Belajar Pribadi (Syathir — XII 1 PA)</h3>
+        <button type="button" class="btn btn-secondary btn-sm" onclick="closeNotes()">Tutup</button>
       </div>
-      <p style="color:var(--muted); font-size:0.88rem; margin-top:0.3rem;">
-        Jot down page numbers, teacher reminders, or extra textbook examples while reviewing.
+      <p style="color:var(--muted); font-size:0.86rem; margin-top:0.3rem;">
+        Catat poin penting Unit 5, 6, atau 7 selama mengulang materi.
       </p>
-      <textarea id="study-notes-textarea" placeholder="Write your notes for Unit 5, Unit 6, and Unit 7 here..."></textarea>
+      <textarea id="notes-textarea" placeholder="Tulis catatanmu di sini..."></textarea>
       <div style="display:flex; justify-content:space-between; align-items:center;">
-        <span id="notes-saved-status" style="font-size:0.84rem; color:var(--success);"></span>
-        <button class="btn btn-primary btn-sm" onclick="saveStudyNotes()">Save Notes</button>
+        <span id="notes-status" style="font-size:0.84rem; color:var(--success); font-weight:600;"></span>
+        <button type="button" class="btn btn-primary btn-sm" onclick="saveNotes()">Simpan Catatan</button>
       </div>
     </div>
   </div>
 
   <footer>
-    Bahasa Inggris Wajib Study Guide (Units 5–7) · Designed for Web &amp; Mobile Study
+    Syathir Athallah Alvis · Kelas XII 1 PA · Bahasa Inggris Tingkat Lanjut (Units 5, 6 &amp; 7)
   </footer>
 
   <script>
-    /* =========================================================================
-       TEXTBOOK STUDY DATA (Verify every item directly against your textbook)
-       ========================================================================= */
-    const STUDY_DATA = {
+    const UNITS = {
       unit5: {
-        id: "unit5",
+        key: "unit5",
         badge: "Unit 5",
         bannerClass: "",
-        title: "Unit 5: [Insert Unit 5 Title from Textbook]",
-        themeOverview:
-          "[Summarize Unit 5's main theme, social function, and reading/speaking/writing communicative purpose based on your textbook.]",
-        communicativeFocus: [
-          "Reading: [Main text genre / purpose]",
-          "Speaking & Writing: [Target communicative expression]",
-          "Textbook Reference: [Chapter / Pages]"
+        title: "Unit 5: Crime, Justice, Employment, Relative Clauses & Obligation",
+        overview:
+          "Membahas istilah hukum dan kejahatan (custody, convicted, alibi, testimony, pleaded/found guilty), dunia kerja dan sektor pekerjaan (financial, agricultural, construction, public, retail, manufacturing, transport, energy, industrial), relative clauses (defining & non-defining), serta ungkapan kewajiban, keharusan, dan izin.",
+        focus: [
+          "Reading & Speaking: Crime & justice + employment/sectors",
+          "Grammar 1: Defining & non-defining relative clauses (who/whom/whose/which/where/when/why)",
+          "Grammar 2: Obligation, necessity & permission (must/have to, need to, should/ought to/had better/supposed to, allowed/permitted/forbidden)"
         ],
         grammar: {
-          pointName: "[Unit 5 Core Grammar Point — e.g., Past Continuous / Conditional / Passive]",
+          title: "Relative Clauses & Obligation / Necessity / Permission",
           explanation:
-            "[Explain when and why this grammar structure is used according to Unit 5 in your textbook.]",
+            "Defining relative clause memberi informasi penting untuk mengidentifikasi nomina (bisa memakai that/who/whom/which atau menghilangkan object pronoun), sedangkan non-defining relative clause memberi informasi tambahan dengan koma dan tidak memakai 'that'. Untuk kewajiban/izin: 'must' sering dipakai untuk aturan/kewajiban internal, 'have to/need to' untuk aturan umum/keharusan, 'should/ought to/had better/be supposed to' untuk saran/ekspektasi, dan 'be allowed/permitted/forbidden to' untuk izin atau larangan.",
           formulas: {
-            affirmative: "Subject + [Auxiliary/Verb] + [Complement]",
-            negative: "Subject + [Auxiliary + not] + [Base/Participle] + [Complement]",
-            interrogative: "[Auxiliary] + Subject + [Base/Participle] + [Complement]?"
+            affirmative: "Rel: Noun + (who/which/whose/where/when) + Clause | Obl: S + must / have to / ought to + V1",
+            negative: "Rel: Non-defining uses commas (no 'that') | Obl: S + don't have to / needn't + V1 (no obligation) | mustn't / not allowed / forbidden + to V1",
+            interrogative: "Rel: (Prep + whom/which) + Clause? | Obl: Must / Does S + have to / Is S + supposed to + V1?"
           },
-          timeMarkers:
-            "[List exact time markers, signal words, or usage conditions from Unit 5, e.g., while, when, at that moment, etc.]",
+          markers:
+            "Time & Usage Markers: in which case, at which time, the result of which, all of whom, none of which; past obligation pakai 'had to' (bukan 'must' untuk masa lalu); formal impersonal 'It is advisable/essential/not permitted/forbidden to...'.",
           examples: [
-            "[Affirmative example sentence 1 — verified against textbook style]",
-            "[Negative example sentence 2 — verified against textbook style]",
-            "[Interrogative example sentence 3 — verified against textbook style]"
+            "(+) The law that was recently passed makes no sense. / German law, which is based on Roman law, is quite different.",
+            "(−) You don't need to tell me how the accident happened. / Visitors are forbidden to bring food into the building.",
+            "(?) Is it up to you whether you take this job, and what happens if you are required to work overtime?"
+          ]
+        },
+        sentenceLab: {
+          prompt: "Pilih kalimat yang paling tepat sesuai aturan Unit 5 (Relative Clauses & Obligation):",
+          options: [
+            {
+              text: "Three suspects were interviewed, all of whom were released without charge.",
+              correct: true,
+              reason: "Benar: 'all of whom' tepat digunakan pada non-defining relative clause merujuk pada orang."
+            },
+            {
+              text: "The emergency number is 999, that is easy to remember.",
+              correct: false,
+              reason: "Kurang tepat: pada non-defining relative clause setelah koma digunakan 'which', bukan 'that'."
+            },
+            {
+              text: "Yesterday I must work late because of a deadline.",
+              correct: false,
+              reason: "Kurang tepat: untuk kewajiban di masa lalu digunakan 'had to', bukan 'must'."
+            }
           ]
         },
         vocabulary: [
-          { word: "[word_5_1]", pos: "noun", meaning: "[Indonesian / English meaning]", example: "[Context sentence from or modeled on Unit 5]" },
-          { word: "[word_5_2]", pos: "verb", meaning: "[Meaning]", example: "[Context sentence]" },
-          { word: "[word_5_3]", pos: "adj.", meaning: "[Meaning]", example: "[Context sentence]" },
-          { word: "[word_5_4]", pos: "noun", meaning: "[Meaning]", example: "[Context sentence]" },
-          { word: "[word_5_5]", pos: "verb", meaning: "[Meaning]", example: "[Context sentence]" },
-          { word: "[word_5_6]", pos: "adv.", meaning: "[Meaning]", example: "[Context sentence]" },
-          { word: "[word_5_7]", pos: "noun", meaning: "[Meaning]", example: "[Context sentence]" },
-          { word: "[word_5_8]", pos: "verb", meaning: "[Meaning]", example: "[Context sentence]" },
-          { word: "[word_5_9]", pos: "adj.", meaning: "[Meaning]", example: "[Context sentence]" },
-          { word: "[word_5_10]", pos: "noun", meaning: "[Meaning]", example: "[Context sentence]" },
-          { word: "[word_5_11]", pos: "verb", meaning: "[Meaning]", example: "[Context sentence]" },
-          { word: "[word_5_12]", pos: "adj.", meaning: "[Meaning]", example: "[Context sentence]" }
+          { word: "custody", pos: "noun", meaning: "tahanan / pengawasan sebelum sidang", example: "She is being held in custody while waiting for her trial." },
+          { word: "convicted", pos: "adj./v.", meaning: "divonis bersalah", example: "He's been convicted of murder and sent to prison." },
+          { word: "alibi", pos: "noun", meaning: "bukti/alasan berada di tempat lain saat kejadian", example: "The defence showed evidence in court which supported the accused's alibi." },
+          { word: "testimony", pos: "noun", meaning: "kesaksian di pengadilan", example: "She gave testimony in court that she had seen the accused." },
+          { word: "money laundering", pos: "noun", meaning: "pencucian uang", example: "A woman was arrested on suspicion of money laundering." },
+          { word: "fraud", pos: "noun", meaning: "penipuan / kecurangan", example: "They made an allegation of fraud against him." },
+          { word: "community service", pos: "noun", meaning: "kerja sosial (hukuman alternatif)", example: "He had to do community service." },
+          { word: "solitary confinement", pos: "noun", meaning: "sel isolasi / kurungan tunggal", example: "It is necessary to hold some prisoners in solitary confinement." },
+          { word: "redundancy", pos: "noun", meaning: "pemutusan hubungan kerja / perampingan posisi", example: "There have been a lot of redundancies in the financial sector." },
+          { word: "sabbatical", pos: "noun", meaning: "cuti panjang berbayar/terencana", example: "A six-month sabbatical is one of the benefits mentioned." },
+          { word: "flexitime", pos: "noun", meaning: "jam kerja fleksibel", example: "Flexitime allows employees to adjust their working hours." },
+          { word: "obliged", pos: "adj.", meaning: "terikat kewajiban / diharuskan", example: "In our contract we are obliged to start work at 8:00." }
         ]
       },
 
       unit6: {
-        id: "unit6",
+        key: "unit6",
         badge: "Unit 6",
         bannerClass: "u6",
-        title: "Unit 6: [Insert Unit 6 Title from Textbook]",
-        themeOverview:
-          "[Summarize Unit 6's main theme, social function, and reading/speaking/writing communicative purpose based on your textbook.]",
-        communicativeFocus: [
-          "Reading: [Main text genre / purpose]",
-          "Speaking & Writing: [Target communicative expression]",
-          "Textbook Reference: [Chapter / Pages]"
+        title: "Unit 6: Images, Emotions, Simple/Continuous Verbs & Participle Clauses",
+        overview:
+          "Membahas kata sifat untuk mendeskripsikan gambar dan emosi, perbedaan simple vs. continuous verbs (termasuk stative verbs dan perubahan makna), serta participle clauses sebagai adverbial maupun setelah nomina.",
+        focus: [
+          "Vocabulary: Adjectives for images (powerful, gritty, evocative, iconic, etc.) & emotions (devastated, restless, petrified, etc.)",
+          "Grammar 1: Simple vs. continuous verbs & non-continuous state verbs",
+          "Grammar 2: Adverbial participle clauses & participle clauses after nouns"
         ],
         grammar: {
-          pointName: "[Unit 6 Core Grammar Point — e.g., Direct & Indirect Speech / Subjunctive / Modals]",
+          title: "Simple & Continuous Verbs + Participle Clauses",
           explanation:
-            "[Explain when and why this grammar structure is used according to Unit 6 in your textbook.]",
+            "Simple verbs dipakai untuk kebiasaan/fakta/hasil selesai/jumlah, sedangkan continuous verbs dipakai untuk aktivitas sementara, menekankan durasi atau proses (bukan hasil), atau kebiasaan menjengkelkan dengan always/constantly. Participle clauses (-ing / past participle / having + V3) meringkas informasi dengan syarat subjek klausa partisipel sama dengan subjek klausa utama.",
           formulas: {
-            affirmative: "Subject + [Auxiliary/Verb] + [Complement]",
-            negative: "Subject + [Auxiliary + not] + [Base/Participle] + [Complement]",
-            interrogative: "[Auxiliary] + Subject + [Base/Participle] + [Complement]?"
+            affirmative: "Simple: S + V1/V2/has V3 | Cont: S + be/have been/will have been + V-ing | Participle: V-ing / V3 / Having + V3, S + Main Clause",
+            negative: "Simple: S + do/does/did not + V1 | Cont: S + be/have not been + V-ing | Participle: Not + V-ing / Not having + V3, S + Main Clause",
+            interrogative: "Simple: Do/Does/Did + S + V1? | Cont: Be/Have + S + (been) + V-ing? | Participle: (Conjunction + V3), S + Main Clause?"
           },
-          timeMarkers:
-            "[List exact time markers, reporting shifts, or usage rules from Unit 6.]",
+          markers:
+            "Markers & Rules: constantly, always, forever (untuk keluhan/kebiasaan berulang di continuous); verbs of thinking/senses/possession (know, believe, suppose, belong, consist) jarang pakai continuous; subjek participle clause wajib sama dengan subjek kalimat utama.",
           examples: [
-            "[Affirmative example sentence 1 — verified against textbook style]",
-            "[Negative example sentence 2 — verified against textbook style]",
-            "[Interrogative example sentence 3 — verified against textbook style]"
+            "(+) Having thought it over, I've decided to refuse their offer. / We found the wallet lying by the side of the road.",
+            "(−) Not having seen the incident, I'm not the best person to tell you what happened.",
+            "(?) Are you being obstinate just to annoy me, or do you see what I mean?"
+          ]
+        },
+        sentenceLab: {
+          prompt: "Pilih kalimat Participle Clause / Verb yang benar sesuai aturan Unit 6:",
+          options: [
+            {
+              text: "Having finally found a job, I called my parents with the happy news.",
+              correct: true,
+              reason: "Benar: 'Having + past participle' menunjukkan tindakan yang selesai lebih dulu sebelum klausa utama."
+            },
+            {
+              text: "Reading the letter, my hands were shaking in excitement.",
+              correct: false,
+              reason: "Kurang tepat: 'my hands' tidak membaca surat; subjeknya harus orang (e.g., Reading the letter, I felt my hands shaking)."
+            },
+            {
+              text: "I have been knowing Nina for ages.",
+              correct: false,
+              reason: "Kurang tepat: 'know' adalah kata kerja keadaan (state verb) yang tidak lazim memakai bentuk continuous."
+            }
           ]
         },
         vocabulary: [
-          { word: "[word_6_1]", pos: "noun", meaning: "[Meaning]", example: "[Context sentence]" },
-          { word: "[word_6_2]", pos: "verb", meaning: "[Meaning]", example: "[Context sentence]" },
-          { word: "[word_6_3]", pos: "adj.", meaning: "[Meaning]", example: "[Context sentence]" },
-          { word: "[word_6_4]", pos: "noun", meaning: "[Meaning]", example: "[Context sentence]" },
-          { word: "[word_6_5]", pos: "verb", meaning: "[Meaning]", example: "[Context sentence]" },
-          { word: "[word_6_6]", pos: "adv.", meaning: "[Meaning]", example: "[Context sentence]" },
-          { word: "[word_6_7]", pos: "noun", meaning: "[Meaning]", example: "[Context sentence]" },
-          { word: "[word_6_8]", pos: "verb", meaning: "[Meaning]", example: "[Context sentence]" },
-          { word: "[word_6_9]", pos: "adj.", meaning: "[Meaning]", example: "[Context sentence]" },
-          { word: "[word_6_10]", pos: "noun", meaning: "[Meaning]", example: "[Context sentence]" },
-          { word: "[word_6_11]", pos: "verb", meaning: "[Meaning]", example: "[Context sentence]" },
-          { word: "[word_6_12]", pos: "adj.", meaning: "[Meaning]", example: "[Context sentence]" }
+          { word: "gritty", pos: "adj.", meaning: "mentah, realistis, dan keras/apa adanya", example: "The photographer has captured gritty scenes of inner-city poverty." },
+          { word: "evocative", pos: "adj.", meaning: "menggugah perasaan atau kenangan", example: "It's a very evocative image you cannot look at without feeling something." },
+          { word: "iconic", pos: "adj.", meaning: "ikonik / sangat dikenal sebagai simbol", example: "The moon landing photo in 1969 is truly iconic." },
+          { word: "bleak", pos: "adj.", meaning: "suram / dingin / hampa", example: "It's quite a bleak image of a house standing alone." },
+          { word: "flawless", pos: "adj.", meaning: "sempurna tanpa cacat", example: "You can create an absolutely flawless image." },
+          { word: "elaborate", pos: "adj.", meaning: "rumit, rinci, dan penuh hiasan", example: "It all looks very elaborate with feathers and gold ribbons." },
+          { word: "devastated", pos: "adj.", meaning: "sangat hancur perasaannya / terpukul", example: "I was absolutely devastated when we lost." },
+          { word: "restless", pos: "adj.", meaning: "gelisah / tidak bisa diam", example: "I was terribly restless and couldn't concentrate." },
+          { word: "speechless", pos: "adj.", meaning: "terdiam / kehabisan kata-kata", example: "I was totally speechless seeing it." },
+          { word: "petrified", pos: "adj.", meaning: "sangat ketakutan / terpaku takut", example: "I felt absolutely petrified when a snake crawled past." },
+          { word: "disillusioned", pos: "adj.", meaning: "kecewa karena kehilangan ilusi/harapan", example: "She felt disillusioned after the project failed." },
+          { word: "gleeful", pos: "adj.", meaning: "gembira / riang penuh semangat", example: "They gave a gleeful reaction to the good news." }
         ]
       },
 
       unit7: {
-        id: "unit7",
+        key: "unit7",
         badge: "Unit 7",
         bannerClass: "u7",
-        title: "Unit 7: [Insert Unit 7 Title from Textbook]",
-        themeOverview:
-          "[Summarize Unit 7's main theme, social function, and reading/speaking/writing communicative purpose based on your textbook.]",
-        communicativeFocus: [
-          "Reading: [Main text genre / purpose]",
-          "Speaking & Writing: [Target communicative expression]",
-          "Textbook Reference: [Chapter / Pages]"
+        title: "Unit 7: Speculation, Deduction, Cleft Sentences & Compound/Suffix Nouns",
+        overview:
+          "Membahas modal & ekspresi deduksi serta spekulasi (must, should, may/might/could, can't/couldn't, bound/likely/unlikely to, it's possible/certain that), cleft sentences untuk penekanan, compound adjectives bagian tubuh, dan noun suffixes (-tion, -ism, -ness).",
+        focus: [
+          "Grammar 1: Deduction & speculation (present, continuous, past & future certainty)",
+          "Grammar 2: Cleft sentences (What..., All..., The thing/reason/place/time..., It be ... that/who/when)",
+          "Vocabulary: Compound adjectives (parts of the body) & nouns with suffixes (-tion, -ism, -ness)"
         ],
         grammar: {
-          pointName: "[Unit 7 Core Grammar Point — e.g., Cause & Effect / Conjunctions / Participle Clauses]",
+          title: "Deduction / Speculation & Cleft Sentences",
           explanation:
-            "[Explain when and why this grammar structure is used according to Unit 7 in your textbook.]",
+            "Gunakan 'must' untuk kepastian logis, 'should' untuk kemungkinan yang diharapkan, 'may/might/could' untuk kemungkinan/spekulasi, dan 'can't/couldn't' untuk ketidakmungkinan logis. Cleft sentences memindahkan fokus informasi ke awal kalimat menggunakan struktur 'What/All/The reason + clause + be + focus' atau 'It + be + focus + that/who/when'.",
           formulas: {
-            affirmative: "Subject + [Auxiliary/Verb] + [Complement]",
-            negative: "Subject
+            affirmative: "Ded/Spec: Modal + V1 / be V-ing / have V3 / have been V-ing | Cleft: What/All + Clause + be + Focus",
+            negative: "Ded/Spec: can't / couldn't / might not + V1 / have V3 | Cleft: It + be + not + Focus + that...",
+            interrogative: "Ded/Spec: Could/Might + S + V1/have V3? | Cleft: What is it that + S + V...?"
+          },
+          markers:
+            "Markers & Rules: bound/likely/unlikely to + V1; almost certainly / probably + will/won't; 'It was not until... that' dan 'It is only when... that' untuk menekankan waktu; sufiks -ness (keadaan/emosi), -ism (paham/sistem), -tion (aksi/konsep).",
+          examples: [
+            "(+) What I really like is watching crime series. / It was Cathy who had the idea.",
+            "(−) The exam can't have been very difficult if you finished in 20 minutes.",
+            "(?) Could she be working late, or is it only when we're busy that problems start?"
+          ]
+        },
+        sentenceLab: {
+          prompt: "Pilih kalimat Cleft Sentence / Speculation yang benar sesuai aturan Unit 7:",
+          options: [
+            {
+              text: "It was not until Lesley went away that I realised how much I missed her.",
+              correct: true,
+              reason: "Benar: pola 'It was not until... that...' menekankan waktu terjadinya kesadaran."
+            },
+            {
+              text: "All what students want is an affordable educational system.",
+              correct: false,
+              reason: "Kurang tepat: setelah 'All' digunakan 'that' atau langsung tanpa 'what' (All that students want / All students want)."
+            },
+            {
+              text: "There is Paris that I've always wanted to visit.",
+              correct: false,
+              reason: "Kurang tepat: untuk menekankan tempat/benda di awal kalimat digunakan 'It is Paris that...'"
+            }
+          ]
+        },
+        vocabulary: [
+          { word: "open-minded", pos: "adj.", meaning: "berpikiran terbuka terhadap ide baru", example: "He considers other points of view—he's open-minded." },
+          { word: "warm-hearted", pos: "adj.", meaning: "berhati hangat / ramah dan peduli", example: "She always helps her friends—she's warm-hearted." },
+          { word: "backbreaking", pos: "adj.", meaning: "sangat melelahkan secara fisik", example: "Carrying heavy boxes upstairs was backbreaking work." },
+          { word: "heartwarming", pos: "adj.", meaning: "menghangatkan hati / menyentuh", example: "The sight of elderly people in love is heartwarming." },
+          { word: "absent-minded", pos: "adj.", meaning: "pelupa karena melamun/memikirkan hal lain", example: "He's absent-minded and may forget to phone you." },
+          { word: "short-sighted", pos: "adj.", meaning: "rabun jauh / kurang berpandangan jauh", example: "I'm short-sighted and can't read distant signs clearly." },
+          { word: "hair-raising", pos: "adj.", meaning: "menegangkan / membuat bulu kuduk berdiri", example: "The faulty bus brakes made it a hair-raising journey." },
+          { word: "mind-boggling", pos: "adj.", meaning: "sangat menakjubkan / sulit dibayangkan", example: "100 billion stars in our galaxy is mind-boggling." },
+          { word: "tongue-tied", pos: "adj.", meaning: "kelu / sulit bicara karena gugup atau malu", example: "She felt tongue-tied when speaking on stage." },
+          { word: "security", pos: "noun", meaning: "keamanan / rasa aman", example: "People seek emotional and financial security." },
+          { word: "perspective", pos: "noun", meaning: "sudut pandang / perspektif", example: "Reading helps you grasp a wider perspective." },
+          { word: "collaboration", pos: "noun", meaning: "kolaborasi / kerja sama", example: "Collaboration (-tion) improves teamwork and innovation." }
+        ]
+      }
+    };
+
+    const QUIZ_BANK = [
+      // Unit 5 (5 questions)
+      { id: 1, unit: "Unit 5", type: "mcq", prompt: "The woman ___ I met at the seminar is an expert in criminal law.", options: ["who / whom", "whose", "where", "when"], answer: "who / whom", explanation: "Merujuk pada objek orang ('the woman'), sehingga 'who' atau 'whom' tepat." },
+      { id: 2, unit: "Unit 5", type: "mcq", prompt: "You ___ bring your own towel to the pool; towels are provided free.", options: ["mustn't", "needn't", "are forbidden to", "had to"], answer: "needn't", explanation: "'Needn't' (atau don't have to) menyatakan tidak ada kewajiban/keharusan." },
+      { id: 3, unit: "Unit 5", type: "fill", prompt: "Lengkapi frasa kewajiban formal: 'Visitors are ___ to bring food into the building.'", answer: "forbidden", explanation: "Dalam aturan resmi/formal, 'be forbidden to' berarti dilarang." },
+      { id: 4, unit: "Unit 5", type: "mcq", prompt: "She was held in ___ while waiting for her court trial.", options: ["custody", "sabbatical", "flexitime", "redundancy"], answer: "custody", explanation: "'In custody' berarti berada dalam tahanan/pengawasan hukum sebelum sidang." },
+      { id: 5, unit: "Unit 5", type: "mcq", prompt: "There have been a lot of ___ in the financial sector this year.", options: ["redundancies", "testimonies", "alibis", "cautions"], answer: "redundancies", explanation: "'Redundancies' berkaitan dengan konteks ketenagakerjaan/sektor keuangan." },
+
+      // Unit 6 (5 questions)
+      { id: 6, unit: "Unit 6", type: "mcq", prompt: "___ behind the bushes, I held my breath and waited.", options: ["Hiding", "Hidden", "Having hidden", "To hide"], answer: "Hiding", explanation: "Present participle 'Hiding' menunjukkan aksi aktif yang berlangsung bersamaan dengan klausa utama." },
+      { id: 7, unit: "Unit 6", type: "mcq", prompt: "Which sentence uses a state verb correctly in the simple form?", options: ["I have known Nina for ages.", "I am knowing Nina for ages.", "Nina is belonging to our club.", "I am supposing you agree."], answer: "I have known Nina for ages.", explanation: "'Know', 'belong', dan 'suppose' umumnya tidak dipakai dalam bentuk continuous." },
+      { id: 8, unit: "Unit 6", type: "fill", prompt: "Lengkapi participle clause: '___ finally found a job, I called my parents.'", answer: "Having", explanation: "'Having + past participle' menunjukkan kejadian yang terjadi lebih awal." },
+      { id: 9, unit: "Unit 6", type: "mcq", prompt: "The photo captures ___ scenes of inner-city life—raw and unpolished.", options: ["gritty", "flawless", "gleeful", "elaborate"], answer: "gritty", explanation: "'Gritty' menggambarkan adegan yang realistis, keras, dan tidak dibuat-buat." },
+      { id: 10, unit: "Unit 6", type: "mcq", prompt: "I felt absolutely ___ when a snake suddenly crawled across my foot.", options: ["petrified", "satisfied", "restless", "gleeful"], answer: "petrified", explanation: "'Petrified' berarti sangat ketakutan menghadapi bahaya mendadak." },
+
+      // Unit 7 (5 questions)
+      { id: 11, unit: "Unit 7", type: "mcq", prompt: "The exam ___ been very difficult if you finished in 20 minutes.", options: ["can't have", "must be", "is bound to", "might be"], answer: "can't have", explanation: "'Can't have + V3' menyatakan kesimpulan bahwa sesuatu hampir mustahil terjadi di masa lalu." },
+      { id: 12, unit: "Unit 7", type: "mcq", prompt: "___ I really like is watching documentary films.", options: ["What", "Who", "Whereby", "Whom"], answer: "What", explanation: "Wh-cleft sentence diawali 'What + clause + be + focus' untuk memberi penekanan." },
+      { id: 13, unit: "Unit 7", type: "fill", prompt: "Lengkapi cleft sentence waktu: 'It was not until Lesley left ___ I realised the truth.'", answer: "that", explanation: "Pola 'It was not until... that...' digunakan untuk menekankan waktu." },
+      { id: 14, unit: "Unit 7", type: "mcq", prompt: "Someone who easily accepts new ideas and different viewpoints is ___.", options: ["open-minded", "short-sighted", "tongue-tied", "backbreaking"], answer: "open-minded", explanation: "'Open-minded' berarti berpikiran terbuka terhadap gagasan/sudut pandang lain." },
+      { id: 15, unit: "Unit 7", type: "mcq", prompt: "Which noun suffix fits 'nervous' to form a noun meaning state/feeling?", options: ["-ness", "-ism", "-tion", "-ment"], answer: "-ness", explanation: "Sufiks '-ness' membentuk kata benda keadaan/emosi (nervousness)." }
+    ];
+
+    const appState = {
+      mastered: JSON.parse(localStorage.getItem("bing_tl_mastered") || "[]"),
+      bestScore: JSON.parse(localStorage.getItem("bing_tl_best") || "null"),
+      quizAnswers: {},
+      quizFilter: "all",
+      flashIndex: { unit5: 0, unit6: 0, unit7: 0 },
+      flashFlipped: { unit5: false, unit6: false, unit7: false },
+      labChoice: { unit5: null, unit6: null, unit7: null }
+    };
+
+    function switchView(viewName) {
+      document.querySelectorAll(".view-section").forEach((el) => el.classList.remove("active"));
+      const target = document.getElementById(`view-${viewName}`);
+      if (target) target.classList.add("active");
+
+      document.querySelectorAll(".nav-btn").forEach((btn) => {
+        btn.classList.toggle("active", btn.dataset.view === viewName);
+      });
+
+      if (viewName === "home") updateHomeStats();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function renderUnit(unitKey) {
+      const u = UNITS[unitKey];
+      const sec = document.getElementById(`view-${unitKey}`);
+
+      sec.innerHTML = `
+        <div class="unit-banner ${u.bannerClass}">
+          <span class="pill">${u.badge}</span>
+          <h1>${u.title}</h1>
+          <p style="color:var(--muted); margin-top:0.35rem;">${u.overview}</p>
+          <div style="display:flex; gap:0.45rem; flex-wrap:wrap; margin-top:0.85rem;">
+            ${u.focus.map((f) => `<span class="pill teal">${f}</span>`).join("")}
+          </div>
+        </div>
+
+        <div class="sub-tabs" role="tablist">
+          <button type="button" class="tab-btn active" data-utab="grammar" onclick="setUnitTab('${unitKey}', 'grammar', this)">Grammar &amp; Lab</button>
+          <button type="button" class="tab-btn" data-utab="vocab" onclick="setUnitTab('${unitKey}', 'vocab', this)">Vocabulary Bank</button>
+          <button type="button" class="tab-btn" data-utab="flashcard" onclick="setUnitTab('${unitKey}', 'flashcard', this)">Flip Flashcards</button>
+        </div>
+
+        <div id="${unitKey}-pane-grammar">
+          <div class="card" style="margin-bottom:1.1rem;">
+            <span class="pill">Grammar Focus</span>
+            <h2 style="font-size:1.3rem;">${u.grammar.title}</h2>
+            <p style="margin-top:0.65rem;">${u.grammar.explanation}</p>
+
+            <div class="formula-grid">
+              <div class="formula-card">
+                <div class="formula-label">Affirmative (+)</div>
+                <div class="formula-text">${u.grammar.formulas.affirmative}</div>
+              </div>
+              <div class="formula-card">
+                <div class="formula-label">Negative (−)</div>
+                <div class="formula-text">${u.grammar.formulas.negative}</div>
+              </div>
+              <div class="formula-card">
+                <div class="formula-label">Interrogative (?)</div>
+                <div class="formula-text">${u.grammar.formulas.interrogative}</div>
+              </div>
+            </div>
+
+            <div class="markers-box">
+              <strong>Time Markers &amp; Usage Rules:</strong> ${u.grammar.markers}
+            </div>
+
+            <h3 style="font-size:1rem; margin-top:1.1rem;">Example Sentences</h3>
+            <ul class="example-list">
+              ${u.grammar.examples.map((ex) => `<li>${ex}</li>`).join("")}
+            </ul>
+          </div>
+
+          <div class="card">
+            <span class="pill amber">Interactive Sentence Lab</span>
+            <h3 style="font-size:1.12rem;">${u.sentenceLab.prompt}</h3>
+            <div class="lab-box" id="${unitKey}-lab-box"></div>
+          </div>
+        </div>
+
+        <div id="${unitKey}-pane-vocab" style="display:none;">
+          <div class="card">
+            <div class="vocab-toolbar">
+              <div>
+                <span class="pill">Vocabulary (${u.vocabulary.length} Items)</span>
+                <h2 style="font-size:1.25rem;">${u.badge} Key Words &amp; Meanings</h2>
+              </div>
+              <input
+                type="text"
+                class="search-input"
+                placeholder="Cari kata, arti, atau contoh kalimat..."
+                oninput="renderVocab('${unitKey}', this.value)"
+              />
+            </div>
+            <div id="${unitKey}-vocab-grid" class="vocab-grid"></div>
+          </div>
+        </div>
+
+        <div id="${unitKey}-pane-flashcard" style="display:none;">
+          <div class="card">
+            <span class="pill teal">Interactive Flip Deck</span>
+            <h2 style="font-size:1.25rem;">Kartu Balik Kosakata ${u.badge}</h2>
+            <div id="${unitKey}-flash-box"></div>
+          </div>
+        </div>
+      `;
+
+      renderLab(unitKey);
+      renderVocab(unitKey, "");
+      renderFlashcard(unitKey);
+    }
+
+    function setUnitTab(unitKey, tabName, btnEl) {
+      const parent = btnEl.parentElement;
+      parent.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+      btnEl.classList.add("active");
+
+      ["grammar", "vocab", "flashcard"].forEach((t) => {
+        const pane = document.getElementById(`${unitKey}-pane-${t}`);
+        if (pane) pane.style.display = t === tabName ? "block" : "none";
+      });
+    }
+
+    function renderLab(unitKey) {
+      const lab = UNITS[unitKey].sentenceLab;
+      const box = document.getElementById(`${unitKey}-lab-box`);
+      const chosenIdx = appState.labChoice[unitKey];
+
+      let html = `<div>`;
+      lab.options.forEach((opt, idx) => {
+        let cls = "choice-chip";
+        if (chosenIdx !== null) {
+          if (idx === chosenIdx) {
+            cls += opt.correct ? " selected-ok" : " selected-bad";
+          } else if (opt.correct) {
+            cls += " selected-ok";
+          }
+        }
+        html += `<button type="button" class="${cls}" onclick="pickLab('${unitKey}', ${idx})">${opt.text}</button>`;
+      });
+      html += `</div>`;
+
+      if (chosenIdx !== null) {
+        const picked = lab.options[chosenIdx];
+        html += `
+          <div class="feedback show ${picked.correct ? "ok" : "err"}">
+            <strong>${picked.correct ? "Tepat!" : "Kurang tepat."}</strong> ${picked.reason}
+          </div>
+        `;
+      }
+
+      box.innerHTML = html;
+    }
+
+    function pickLab(unitKey, idx) {
+      appState.labChoice[unitKey] = idx;
+      renderLab(unitKey);
+    }
+
+    function renderVocab(unitKey, query) {
+      const grid = document.getElementById(`${unitKey}-vocab-grid`);
+      const q = (query || "").trim().toLowerCase();
+      const list = UNITS[unitKey].vocabulary.filter(
+        (v) =>
+          !q ||
+          v.word.toLowerCase().includes(q) ||
+          v.meaning.toLowerCase().includes(q) ||
+          v.example.toLowerCase().includes(q)
+      );
+
+      if (!list.length) {
+        grid.innerHTML = `<p style="color:var(--muted);">Tidak ada kosakata yang cocok.</p>`;
+        return;
+      }
+
+      grid.innerHTML = list
+        .map((item) => {
+          const id = `${unitKey}:${item.word}`;
+          const done = appState.mastered.includes(id);
+          return `
+            <div class="vocab-card ${done ? "mastered" : ""}" onclick="toggleVocabDone('${unitKey}', '${item.word.replace(/'/g, "\\'")}', '${q.replace(/'/g, "\\'")}')">
+              <div class="vocab-top">
+                <span class="vocab-word">${item.word}</span>
+                <span class="vocab-pos">${item.pos}</span>
+              </div>
+              <div class="vocab-meaning">${item.meaning}</div>
+              <div class="vocab-example">"${item.example}"</div>
+              <div class="vocab-status">${done ? "✓ Sudah dikuasai" : "Klik untuk tandai selesai"}</div>
+            </div>
+          `;
+        })
+        .join("");
+    }
+
+    function toggleVocabDone(unitKey, word, query) {
+      const id = `${unitKey}:${word}`;
+      const idx = appState.mastered.indexOf(id);
+      if (idx >= 0) appState.mastered.splice(idx, 1);
+      else appState.mastered.push(id);
+      localStorage.setItem("bing_tl_mastered", JSON.stringify(appState.mastered));
+      renderVocab(unitKey, query);
+      updateHomeStats();
+    }
+
+    function renderFlashcard(unitKey) {
+      const list = UNITS[unitKey].vocabulary;
+      const idx = appState.flashIndex[unitKey];
+      const flipped = appState.flashFlipped[unitKey];
+      const card = list[idx];
+      const box = document.getElementById(`${unitKey}-flash-box`);
+
+      box.innerHTML = `
+        <div class="flash-stage">
+          <div style="font-size:0.82rem; color:var(--muted); font-weight:700;">
+            Kartu ${idx + 1} dari ${list.length} · <span class="vocab-pos">${card.pos}</span>
+          </div>
+          <div class="flash-word">${card.word}</div>
+          ${
+            flipped
+              ? `<div class="flash-back">
+                   <div style="font-weight:700; font-size:1rem;">${card.meaning}</div>
+                   <div style="color:var(--muted); font-style:italic; margin-top:0.35rem;">"${card.example}"</div>
+                 </div>`
+              : `<div style="color:var(--muted); font-size:0.88rem;">Klik "Balik Kartu" untuk melihat arti dan contoh kalimat.</div>`
+          }
+          <div style="display:flex; justify-content:center; gap:0.5rem; flex-wrap:wrap; margin-top:1.1rem;">
+            <button type="button" class="btn btn-secondary btn-sm" onclick="stepFlash('${unitKey}', -1)">Sebelumnya</button>
+            <button type="button" class="btn btn-primary btn-sm" onclick="flipFlash('${unitKey}')">${flipped ? "Tutup Arti" : "Balik Kartu"}</button>
+            <button type="button" class="btn btn-secondary btn-sm" onclick="stepFlash('${unitKey}', 1)">Berikutnya</button>
+          </div>
+        </div>
+      `;
+    }
+
+    function flipFlash(unitKey) {
+      appState.flashFlipped[unitKey] = !appState.flashFlipped[unitKey];
+      renderFlashcard(unitKey);
+    }
+
+    function stepFlash(unitKey, delta) {
+      const total = UNITS[unitKey].vocabulary.length;
+      appState.flashIndex[unitKey] = (appState.flashIndex[unitKey] + delta + total) % total;
+      appState.flashFlipped[unitKey] = false;
+      renderFlashcard(unitKey);
+    }
+
+    /* Quiz */
+    function setQuizFilter(filter, btnEl) {
+      appState.quizFilter = filter;
+      document.querySelectorAll("[data-qfilter]").forEach((b) => b.classList.remove("active"));
+      if (btnEl) btnEl.classList.add("active");
+      renderQuiz();
+    }
+
+    function renderQuiz() {
+      const container = document.getElementById("quiz-list");
+      const items =
+        appState.quizFilter === "all"
+          ? QUIZ_BANK
+          : QUIZ_BANK.filter((q) => q.unit === appState.quizFilter);
+
+      container.innerHTML = items
+        .map((q) => {
+          const ans = appState.quizAnswers[q.id];
+          let body = "";
+
+          if (q.type === "mcq") {
+            body = `
+              <div class="options-grid">
+                ${q.options
+                  .map((opt) => {
+                    let cls = "opt-btn";
+                    if (ans) {
+                      if (opt === q.answer) cls += " correct";
+                      else if (opt === ans.chosen && !ans.ok) cls += " wrong";
+                    }
+                    return `<button type="button" class="${cls}" ${ans ? "disabled" : ""} onclick="answerMcq(${q.id}, '${opt.replace(/'/g, "\\'")}')">${opt}</button>`;
+                  })
+                  .join("")}
+              </div>
+            `;
+          } else {
+            const val = ans ? ans.chosen : "";
+            body = `
+              <div class="fill-wrap">
+                <input type="text" class="fill-input" id="q-fill-${q.id}" value="${val.replace(/"/g, "&quot;")}" placeholder="Ketik jawabanmu..." ${ans ? "disabled" : ""} />
+                <button type="button" class="btn btn-primary btn-sm" ${ans ? "disabled" : ""} onclick="answerFill(${q.id})">Cek Jawaban</button>
+              </div>
+            `;
+          }
+
+          const fbCls = ans ? `feedback show ${ans.ok ? "ok" : "err"}` : "feedback";
+          const fbMsg = ans
+            ? `${ans.ok ? "Benar!" : `Belum tepat. Jawaban benar: ${q.answer}`} — ${q.explanation}`
+            : "";
+
+          return `
+            <div class="question-card">
+              <div class="q-meta">
+                <span>Soal ${q.id} · ${q.unit}</span>
+                <span>${q.type === "mcq" ? "Pilihan Ganda" : "Isian Singkat"}</span>
+              </div>
+              <div class="q-prompt">${q.prompt}</div>
+              ${body}
+              <div class="${fbCls}">${fbMsg}</div>
+            </div>
+          `;
+        })
+        .join("");
+
+      updateQuizScore();
+    }
+
+    function answerMcq(qid, chosen) {
+      const q = QUIZ_BANK.find((x) => x.id === qid);
+      if (!q || appState.quizAnswers[qid]) return;
+      appState.quizAnswers[qid] = { chosen, ok: chosen === q.answer };
+      renderQuiz();
+    }
+
+    function answerFill(qid) {
+      const q = QUIZ_BANK.find((x) => x.id === qid);
+      const input = document.getElementById(`q-fill-${qid}`);
+      if (!q || !input || appState.quizAnswers[qid]) return;
+      const val = input.value.trim();
+      if (!val) return;
+      appState.quizAnswers[qid] = { chosen: val, ok: val.toLowerCase() === q.answer.toLowerCase() };
+      renderQuiz();
+    }
+
+    function updateQuizScore() {
+      const entries = Object.values(appState.quizAnswers);
+      const correct = entries.filter((e) => e.ok).length;
+      document.getElementById("quiz-score-badge").textContent =
+        `Skor: ${correct} / ${QUIZ_BANK.length} (${entries.length} terjawab)`;
+
+      if (entries.length === QUIZ_BANK.length) {
+        if (appState.bestScore === null || correct > appState.bestScore) {
+          appState.bestScore = correct;
+          localStorage.setItem("bing_tl_best", JSON.stringify(correct));
+        }
+      }
+      updateHomeStats();
+    }
+
+    function resetQuiz() {
+      appState.quizAnswers = {};
+      renderQuiz();
+    }
+
+    function updateHomeStats() {
+      const totalVocab =
+        UNITS.unit5.vocabulary.length + UNITS.unit6.vocabulary.length + UNITS.unit7.vocabulary.length;
+      document.getElementById("home-vocab-stat").textContent = `${appState.mastered.length} / ${totalVocab}`;
+      document.getElementById("home-quiz-stat").textContent =
+        appState.bestScore !== null ? `${appState.bestScore} / ${QUIZ_BANK.length}` : "Belum dikerjakan";
+    }
+
+    /* Notes */
+    function openNotes() {
+      document.getElementById("notes-textarea").value = localStorage.getItem("bing_tl_notes") || "";
+      document.getElementById("notes-status").textContent = "";
+      document.getElementById("notes-modal").classList.add("open");
+    }
+
+    function closeNotes() {
+      document.getElementById("notes-modal").classList.remove("open");
+    }
+
+    function handleBackdropClick(e) {
+      if (e.target.id === "notes-modal") closeNotes();
+    }
+
+    function saveNotes() {
+      localStorage.setItem("bing_tl_notes", document.getElementById("notes-textarea").value);
+      document.getElementById("notes-status").textContent = "Catatan tersimpan.";
+    }
+
+    // Boot
+    renderUnit("unit5");
+    renderUnit("unit6");
+    renderUnit("unit7");
+    renderQuiz();
+    updateHomeStats();
+  </script>
+</body>
+</html>
